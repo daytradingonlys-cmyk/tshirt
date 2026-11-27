@@ -1,0 +1,8 @@
+{
+  "name": "Remix WearYourArt - 3D Custom Apparel Studio",
+  "description": "Interactive 3D custom apparel platform with AI graphic generation, multi-cut 3D t-shirt visualization, GSM \u0026 fabric transparency, 100+ color palette, and dynamic DTG/DTF pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
